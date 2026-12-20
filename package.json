@@ -1,0 +1,17 @@
+{
+  "name": "phoenix",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "A mobile-first personal growth tracker.",
+  "scripts": {
+    "test": "node --test",
+    "check": "node --check src/app.js && node --check src/model.js && node scripts/check.mjs",
+    "build": "node scripts/build.mjs",
+    "start": "node scripts/serve.mjs",
+    "security": "node scripts/security-check.mjs"
+  },
+  "engines": {
+    "node": ">=22"
+  }
+}
